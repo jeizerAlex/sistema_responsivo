@@ -1,0 +1,78 @@
+/* ====== PANTALLA INICIO ====== */
+.inicio {
+    text-align: center;
+    color: white;
+    width: 90%;
+    max-width: 500px;
+}
+
+/* TITULO */
+.inicio h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* SUBTITULO */
+.subtitulo {
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+/* CONTENEDOR BOTONES */
+.botones {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+/* BOTONES GENERALES */
+.btn {
+    text-decoration: none;
+    padding: 18px 30px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 15px;
+    min-width: 180px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* BOTÓN DOCENTE */
+.docente {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+}
+
+/* BOTÓN TÉCNICO */
+.tecnico {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+    color: #333;
+}
+
+/* EFECTO HOVER */
+.btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+/* TEXTO DESCRIPCIÓN */
+.descripcion {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-top: 10px;
+}
+
+/* 📱 RESPONSIVO */
+@media (max-width: 600px) {
+    .inicio h1 {
+        font-size: 28px;
+    }
+
+    .btn {
+        width: 100%;
+        font-size: 22px;
+    }
+}
